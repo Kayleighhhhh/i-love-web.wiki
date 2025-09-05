@@ -7,3 +7,7 @@ studievragen
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/background-image
 hoe ik een afbeelding als achtergrond moet zetten.
+
+04-09-25
+
+ik heb vandaag de hele dag besteed aan mijn visitekaartje
