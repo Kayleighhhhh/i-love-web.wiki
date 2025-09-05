@@ -2,4 +2,5 @@ Welcome to the i-love-web wiki! Deze wiki gebruik ik om mijn voortgang op te sla
 
 handige links:
 https://github.com/Kayleighhhhh
+
 https://codepen.io/Kayleigh-van-der-Ham/pens/forked
