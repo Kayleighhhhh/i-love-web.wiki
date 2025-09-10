@@ -29,3 +29,10 @@ ik vind het gebruiken van figma interessant.
 
 ik heb vandaag aan de css challenges gewerkt en verder aan de squad page
 
+10-09-25
+
+3 dingen die ik vandaag heb geleerd zijn:
+hoe ik een afbeelding als achtergrond zet.
+wat een media query is en hoe ik die gebruik.
+het verschil tussen de pixels en resolutie van mijn telefoon.
+
