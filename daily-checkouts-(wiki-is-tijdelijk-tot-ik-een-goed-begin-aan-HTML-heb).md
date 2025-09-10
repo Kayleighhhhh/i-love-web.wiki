@@ -24,3 +24,8 @@ ik vind alle verschillende ideeën interessant.
 ik vind het gebruiken van figma interessant.
 
 1 vraag: mogen we samen met 1 laptop code schrijven?
+
+09-09-25
+
+ik heb vandaag aan de css challenges gewerkt en verder aan de squad page
+
