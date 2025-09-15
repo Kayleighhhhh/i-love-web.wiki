@@ -36,3 +36,13 @@ hoe ik een afbeelding als achtergrond zet.
 wat een media query is en hoe ik die gebruik.
 het verschil tussen de pixels en resolutie van mijn telefoon.
 
+15-09-25
+op welke manieren kan je visuele hierarchie aanbrengen in je ontwerp?
+ja kan visuele hierarchie in de vormgeven toegoeven met grootes, witruimtes, kleuren, positie en animatie.
+
+welke niveaus van visuele hierarchie heb ik geleerd?
+de omgekeerde piramide met bovenop alle belangrijke informatie, in het midden de belangrijke details en onderop alle achtergrond informatie.
+
+wie is joshua porter?
+joshua porter is de oprichter van bokardo design. hij is opgegroeid in maine en hij heeft een tweeling zus en een oudere broer.
+
