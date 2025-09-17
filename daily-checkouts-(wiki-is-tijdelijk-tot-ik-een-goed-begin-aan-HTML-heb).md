@@ -46,4 +46,5 @@ de omgekeerde piramide met bovenop alle belangrijke informatie, in het midden de
 wie is joshua porter?
 joshua porter is de oprichter van bokardo design. hij is opgegroeid in maine en hij heeft een tweeling zus en een oudere broer.
 
+17-09-25
 vandaag heb ik een aantal dingen over github branches geleerd, ook over de pull requests en ik heb geleerd dat ik bij een volgende gezamelijke opdracht niet de owner van de repository wil zijn. we zijn vandaag veel bezig in github. ik heb de readme geschreven en we zijn nu alles samen aan het voegen en laatste aanpassingen voor vrijdag aan het maken.
