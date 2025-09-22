@@ -48,3 +48,10 @@ joshua porter is de oprichter van bokardo design. hij is opgegroeid in maine en 
 
 17-09-25
 vandaag heb ik een aantal dingen over github branches geleerd, ook over de pull requests en ik heb geleerd dat ik bij een volgende gezamelijke opdracht niet de owner van de repository wil zijn. we zijn vandaag veel bezig in github. ik heb de readme geschreven en we zijn nu alles samen aan het voegen en laatste aanpassingen voor vrijdag aan het maken.
+
+22-09-25
+vandaag heb ik geleerd hoe een briefing eruit ziet, hoe je een debriefing schrijft en het meest belangrijke dat het oke is om even in paniek te raken als iets niet duidelijk is. je kunt altijd hulp zoeken en er weer uit komen.
+
+wat ik deze sprint wil leren.
+hoe ziet een mooie digital catalogus eruit?
+hoe kan ik een catalogus interactief maken?
