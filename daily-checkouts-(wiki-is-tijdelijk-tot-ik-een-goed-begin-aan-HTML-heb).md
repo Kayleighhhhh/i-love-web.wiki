@@ -55,3 +55,10 @@ vandaag heb ik geleerd hoe een briefing eruit ziet, hoe je een debriefing schrij
 wat ik deze sprint wil leren.
 hoe ziet een mooie digital catalogus eruit?
 hoe kan ik een catalogus interactief maken?
+
+24-09-25
+ik heb geleerd dat ik <img> in mijn schets niet met een kruis moet tekenen maar een klein figuurtje zodat het voor mij duidelijk is dat het een img is
+ik heb geleerd hoe ik een wireframe kan scheten en hoe ik mijn bedoeling laat zien.
+ik heb door de breakdown schets geleerd dat ik een filter met <select> kan maken.
+ik heb geleerd wat het verschil tussen HiFi en LoFi is.
+
