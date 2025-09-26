@@ -62,3 +62,9 @@ ik heb geleerd hoe ik een wireframe kan scheten en hoe ik mijn bedoeling laat zi
 ik heb door de breakdown schets geleerd dat ik een filter met <select> kan maken.
 ik heb geleerd wat het verschil tussen HiFi en LoFi is.
 
+26-09-25
+
+de feedback die ik heb ontvangen waren voornamelijk kleine foutjes die ik heb gemist en waar ik heel blij mee ben dat ik het gelijk heb kunnen aanpassen.
+ik hoop dat de ander wat aan de feedback die ik samen met rowan gestuurd heb had. we hebben kleine foutjes en dingen die op de verkeerde plek stonden aangegeven.
+
+tip van mentor: css beginnen met responsive maken.
