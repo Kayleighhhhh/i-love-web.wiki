@@ -68,3 +68,10 @@ de feedback die ik heb ontvangen waren voornamelijk kleine foutjes die ik heb ge
 ik hoop dat de ander wat aan de feedback die ik samen met rowan gestuurd heb had. we hebben kleine foutjes en dingen die op de verkeerde plek stonden aangegeven.
 
 tip van mentor: css beginnen met responsive maken.
+
+29-09-25
+in een grid layout zet je alles op precieze plaatsen in een grid in flexbox kan je alles los neer zetten.
+
+de default layout is flow.
+
+voor de boeken in de catalogus heb ik een grid nodig en voor de select en search ga ik flex gebruiken.
