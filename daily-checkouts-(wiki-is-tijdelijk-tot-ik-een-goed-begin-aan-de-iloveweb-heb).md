@@ -75,3 +75,8 @@ in een grid layout zet je alles op precieze plaatsen in een grid in flexbox kan 
 de default layout is flow.
 
 voor de boeken in de catalogus heb ik een grid nodig en voor de select en search ga ik flex gebruiken.
+
+6-10-25
+ik gebuik 4 spaties, een witregel tussen verschillende onderwerpen en een duidelijke map structuur waarin ik de fotos in mappen gesorteerd op de verschillende onderwerpen.
+ik zou het zelf nog kunnen verbeteren door meer comment te schijven voor wat wat is en om de pagina van boven naar beneden te maken en niet alleen de onderwerpen waar ik op dat moment zin in heb.
+refactoren si het opnieuw opmaken van de structuur waarmee je dan makkelijk de afgesproken code conventies kan toepassen.
