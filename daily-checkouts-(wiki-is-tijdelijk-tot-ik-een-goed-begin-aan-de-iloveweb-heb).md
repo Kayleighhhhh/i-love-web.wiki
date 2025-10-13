@@ -80,3 +80,12 @@ voor de boeken in de catalogus heb ik een grid nodig en voor de select en search
 ik gebuik 4 spaties, een witregel tussen verschillende onderwerpen en een duidelijke map structuur waarin ik de fotos in mappen gesorteerd op de verschillende onderwerpen.
 ik zou het zelf nog kunnen verbeteren door meer comment te schijven voor wat wat is en om de pagina van boven naar beneden te maken en niet alleen de onderwerpen waar ik op dat moment zin in heb.
 refactoren si het opnieuw opmaken van de structuur waarmee je dan makkelijk de afgesproken code conventies kan toepassen.
+
+13-10-25
+toegankelijkheid is belangrijk voor mensen die sclechtziend, slechthorend op toevalling een arm hebben gebroken.
+
+voor woensdag moet ik nog de samenvatting in de readme schrijven.
+
+:focus ::selection en alt aan fotos toepassen
+
+prefers reduced motion
