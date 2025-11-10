@@ -96,3 +96,9 @@ geel op blauw heeft goede contrast
 rood op groen heeft slechte contrast
 
 voor nu houd ik me aan AA omdat het mooi in het midden zit en als het voor een opdracht beter moet kan ik het altijd nog aanpassen
+
+10-11-25
+ik heb vandaag geleed hoe je meerdere lagen gebruikt in figma, hoe je een styleguide maakt en wat een interface inventory is.
+https://zeroheight.com/726f8c765/p/860e14-typography
+studiodumbar.com
+![Media](https://github.com/user-attachments/assets/0d97b233-21db-42c3-85a3-9de03d986226)
