@@ -102,3 +102,11 @@ ik heb vandaag geleed hoe je meerdere lagen gebruikt in figma, hoe je een styleg
 https://zeroheight.com/726f8c765/p/860e14-typography
 studiodumbar.com
 ![Media](https://github.com/user-attachments/assets/0d97b233-21db-42c3-85a3-9de03d986226)
+
+17-11-25
+basisregels voor goed leesbare teksten zijn minimaal 16 px en 1.4 line height.
+font stack gebruikt je website als je normale font niet werkt (als je fallback fonts heb opgegeven)
+font family is het lettertype die je wilt gebruiken zoals serif, sans-serif en monospace
+@fontface gebruik je om je eigen gedownloadenfont te gebruiken
+absolute length units , font relative units, viewport relative units,
+ik zorg dat de tekst goed te lezen is en ga dit controleren op meerdere schermen
