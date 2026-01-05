@@ -22,6 +22,16 @@ de default layout is flow.
 
 voor de boeken in de catalogus heb ik een grid nodig en voor de select en search ga ik flex gebruiken.
 
+01-10-25
+
+eigenschappen van een leesbare tekst
+> Duidelijke opbouw: Gebruik titels, tussenkoppen en een logische volgorde.
+Korte alinea's: Maximaal 3-5 regels per alinea; lange lappen tekst schrikken af.
+Witregels: Voldoende witruimte tussen alinea's en secties.
+
+welke stappen voor mobile first?
+> eerst alleen onder elkaar en voor mobile screen goed zetten dan met media queries met min width naar een groot scherm maken.
+
 6-10-25 
 
 ik gebuik 4 spaties, een witregel tussen verschillende onderwerpen en een duidelijke map structuur waarin ik de fotos in mappen gesorteerd op de verschillende onderwerpen. ik zou het zelf nog kunnen verbeteren door meer comment te schijven voor wat wat is en om de pagina van boven naar beneden te maken en niet alleen de onderwerpen waar ik op dat moment zin in heb. refactoren si het opnieuw opmaken van de structuur waarmee je dan makkelijk de afgesproken code conventies kan toepassen.
