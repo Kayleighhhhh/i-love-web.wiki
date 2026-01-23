@@ -1,6 +1,6 @@
 🫣 - 0 punten - ik ben hier nog niet aan toegekomen 😅 - 1 punt - ik heb hiermee geexperimenteerd, maar ik weet nog niet goed wat het is 🤓 - 2 punten - ik begrijp dit, maar ik kan het nog niet (helemaal) zelfstandig toepassen 🍗 - 3 punten - i got this
 
-51 punten!
+50 punten!
 
 Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden. 🍗
 
