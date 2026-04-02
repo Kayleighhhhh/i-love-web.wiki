@@ -2,37 +2,37 @@
 
 
 
-1.Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 🤓
+1.Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 😅
 
 
-2.Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code🥞
+2.Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code🤓
 
 
-3.Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is🥞
+3.Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is🤓
 
 
 4.Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server🤓
 
 
-5.Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken🤓
+5.Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken😅
 
 
-6.Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp🥞
+6.Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp🤓
 
 
-7.Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken🤓
+7.Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken😅
 
 
-8.Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen🤓
+8.Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen😅
 
 
-9.Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is🤓
+9.Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is😅
 
 
-10.Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints🤓
+10.Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints😅
 
 
-11.Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen🥞
+11.Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen😅
 
 
 12.Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen🤓
@@ -53,7 +53,7 @@
 17.Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript😅
 
 
-18.Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises🤓
+18.Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises😅
 
 
 19.Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS🤓
