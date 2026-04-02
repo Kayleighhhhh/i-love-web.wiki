@@ -1,6 +1,6 @@
 🫣 - 0 punten - ik ben hier nog niet aan toegekomen 😅 - 1 punt - ik heb hiermee geexperimenteerd, maar ik weet nog niet goed wat het is 🤓 - 2 punten - ik begrijp dit, maar ik kan het nog niet (helemaal) zelfstandig toepassen 🥞 - 3 punten - i got this
 
-
+48 punten
 
 1.Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 🤓
 
