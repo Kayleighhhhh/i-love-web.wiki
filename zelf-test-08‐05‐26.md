@@ -26,7 +26,7 @@
 
 6. Ik snap wat de async en await keywords doen in JavaScript code
 
-🍦async in js betekent dat je de functie anders gaat gebruiken dan hoe die werkt dacht ik? nu ik het zo zie staan denk ik klopt dit wel?. await in js betekent dat js moet wachten tot dit helemaal geladen is voordat js doorgaat naar de volgende regel.
+🤓 async in js betekent dat je de functie anders gaat gebruiken dan hoe die werkt dacht ik? nu ik het zo zie staan denk ik klopt dit wel?. await in js betekent dat js moet wachten tot dit helemaal geladen is voordat js doorgaat naar de volgende regel.
 
 7. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
 
