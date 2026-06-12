@@ -33,3 +33,5 @@ https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introd
 https://liquidjs.com/filters/overview.html
 
 https://render.com/docs/deploys
+
+https://stackoverflow.com/a/56030447 (media query in picture element)
